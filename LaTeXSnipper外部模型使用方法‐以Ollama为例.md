@@ -16,7 +16,7 @@
 
 # 4.在LaTeXSnipper设置页面配置GLM-OCR模型
 ## 下拉框选择GLM-OCR，应用预设后，把glm-ocr改为glm-ocr:latest，点击测试链接：
-<img width="752" height="914" alt="image" src="https://github.com/user-attachments/assets/6010b77d-7e4d-412b-beac-0964b9665daa" />
+<img width="526" height="659" alt="image" src="https://github.com/user-attachments/assets/fba97f34-e704-45c2-9b92-6988dc7f151c" />
 
 ## 测试链接成功后即可正常使用软件的所有功能。以后每次使用前打开终端输入 ollama serve 就行了
 
